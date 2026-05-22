@@ -4,12 +4,19 @@ This Python script utilizes computer vision to create an eye-tracking mouse cont
 
 ## Setup
 
-### Prerequisites
+## Features
+- Double Eye Blink → Like Video
+- Eye Down → Next Reel
+- Eye Up → Previous Reel
+- Both Eyes Closed → Pause/Play
 
-- Python 3.x
+## Tech Stack
+- Python
 - OpenCV
 - MediaPipe
+- GazeTracking
 - PyAutoGUI
+- Streamlit
 
 ### Installation
 
@@ -69,4 +76,3 @@ This Python script utilizes computer vision to create an eye-tracking mouse cont
 - The script uses the [MediaPipe](https://mediapipe.dev/) library for face mesh detection.
 - [PyAutoGUI](https://pyautogui.readthedocs.io/) is used for mouse control.
 
-Feel free to customize the README file further based on your project's specific details and requirements.
